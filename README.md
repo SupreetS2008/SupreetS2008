@@ -18,6 +18,13 @@ I am a first-year engineering student interested in the intersection of physical
 
 [RedWing Robotics website project](https://github.com/SupreetS2008/Redwing-tech) · [Earlier community photography website](https://supreets2008.github.io/)
 
+## Hackathon projects
+
+| Project | Engineering focus | Technology |
+| --- | --- | --- |
+| [**Frat Flicks**](https://github.com/NikhilMuvva/frat-flick) · TAMU HowdyHack 2026 | Team-built rhythm game controlled by webcam-tracked two-finger gestures, with beatmaps, scoring, and keyboard fallback | Godot 4, Python, MediaPipe, OpenCV |
+| [**SnoozeLose**](https://github.com/Uma210/SnoozeLose) | Team-built iOS alarm app prototype exploring game-based alarm dismissal and an animated penguin companion, Pebble | SwiftUI, Xcode, WebView |
+
 ## Additional engineering experience
 
 - **REDstone / Texas A&M student rocketry** — student team experience with CAD, avionics, and engineering workflows.
