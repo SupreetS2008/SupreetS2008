@@ -16,7 +16,7 @@ I am a first-year engineering student interested in the intersection of physical
 | **ZeroBit GPS** (private development) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
 | [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Early conceptual airframe geometry for an RC aircraft design exploration; not flight validated | CAD, STEP, STL |
 
-[Personal engineering website](https://supreets2008.github.io/) · [Redwing Tech project](https://github.com/SupreetS2008/Redwing-tech)
+[RedWing Robotics website project](https://github.com/SupreetS2008/Redwing-tech) · [Earlier community photography website](https://supreets2008.github.io/)
 
 ## Additional engineering experience
 
