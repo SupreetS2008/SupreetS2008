@@ -21,6 +21,39 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 | **ZeroBit GPS** (private development) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
 | [**RedWing Robotics website**](https://github.com/SupreetS2008/Redwing-tech) | Robotics organization website | HTML, CSS |
 
+## Project gallery
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/SupreetS2008/flightline-portfolio"><img src="https://raw.githubusercontent.com/SupreetS2008/flightline-portfolio/main/assets/teton-golden-hour.jpg" width="380" alt="Grand Teton environment artwork used by Flightline"></a>
+<br><strong><a href="https://github.com/SupreetS2008/flightline-portfolio">Flightline</a></strong>
+<br>Flight environment artwork · WebGL &amp; Three.js
+<br><sub><a href="https://github.com/SupreetS2008/flightline-portfolio/blob/main/credits.html">Asset credits</a></sub>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/SupreetS2008/tiltwing-cad-study"><img src="https://raw.githubusercontent.com/SupreetS2008/tiltwing-cad-study/main/assets/tiltwing-isometric.png" width="380" alt="Isometric CAD render of the tilt-wing airframe"></a>
+<br><strong><a href="https://github.com/SupreetS2008/tiltwing-cad-study">Tilt-wing CAD study</a></strong>
+<br>Isometric render of the conceptual STL mesh
+<br><sub><a href="https://github.com/SupreetS2008/tiltwing-cad-study/blob/main/assets/tiltwing-top.png">Top-down render</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/NikhilMuvva/frat-flick"><img src="https://raw.githubusercontent.com/NikhilMuvva/frat-flick/main/docs/screenshots/05_gameplay.png" width="380" alt="Frat Flicks gameplay screenshot showing rhythm targets and score"></a>
+<br><strong><a href="https://github.com/NikhilMuvva/frat-flick">Frat Flicks</a></strong>
+<br>Original team gameplay screenshot · HowdyHack 2026
+<br><sub><a href="https://github.com/NikhilMuvva/frat-flick/blob/main/docs/screenshots/01_title.png">Title screen</a></sub>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Uma210/SnoozeLose"><img src="https://raw.githubusercontent.com/Uma210/SnoozeLose/main/final-product/app/SnoozeLose/Assets.xcassets/AppIcon.appiconset/SnoozeLoseIcon.png" width="155" alt="SnoozeLose penguin alarm app icon"> <img src="https://raw.githubusercontent.com/Uma210/SnoozeLose/main/final-product/app/SnoozeLose/Assets.xcassets/PebbleLoading.imageset/PebbleLoading.png" width="146" alt="Pebble penguin character artwork"></a>
+<br><strong><a href="https://github.com/Uma210/SnoozeLose">SnoozeLose</a></strong>
+<br>Original team app icon and Pebble character art
+<br><sub>SwiftUI alarm app prototype</sub>
+</td>
+</tr>
+</table>
+
 ## Engineering & research experience
 
 **REDstone — Texas A&M University** | Avionics & Fluids · Fall 2026–Present
