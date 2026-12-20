@@ -1,3 +1,5 @@
+![Kyrie Irving raising his arms in an arena](assets/profile-banner.jpg)
+
 # Supreet Sudharshana
 
 **Texas A&M Engineering ’30 | Avionics, autonomous systems, CAD & software**
