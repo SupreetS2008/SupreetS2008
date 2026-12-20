@@ -1,22 +1,39 @@
 # Supreet Sudharshana
 
-**Engineering student at Texas A&M University | Aerospace, avionics & software**
+**Texas A&M Engineering ’30 | Avionics, autonomous systems, CAD & software**
 
 [![Texas A&M](https://img.shields.io/badge/Texas%20A%26M-500000?style=flat-square)](https://www.tamu.edu/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supreet-sudharshana/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SupreetS2008)
 
-I am a first-year engineering student interested in the intersection of physical systems and software. I enjoy moving from an idea to a CAD model, a prototype, and a testable implementation. My interests include flight systems, robotics, avionics, and technical tools that make engineering work easier to understand.
+I'm a first-year General Engineering student at Texas A&M University (intended Mechanical Engineering, expected May 2030) with a strong interest in aerospace. I build at the intersection of software, electronics, and mechanical design, from sensor visualization and avionics interfaces to robotics and aircraft CAD.
+
+**Seeking:** Summer 2027 engineering internships and undergraduate research in avionics, autonomous systems, GNC, and mechanical design.
 
 ## Selected projects
 
 | Project | Engineering focus | Technology |
 | --- | --- | --- |
-| [**Flightline**](https://github.com/SupreetS2008/flightline-portfolio) | Interactive flight-themed engineering portfolio, terrain rendering and flight controls | JavaScript, Three.js, WebGL |
+| [**Flightline**](https://github.com/SupreetS2008/flightline-portfolio) | Interactive flight-themed engineering portfolio with 3D terrain and flight controls | JavaScript, Three.js, WebGL |
+| [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Conceptual RC airframe geometry study; not flight validated | CAD, STEP, STL |
 | **ZeroBit GPS** (private development) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
-| [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Early conceptual airframe geometry for an RC aircraft design exploration; not flight validated | CAD, STEP, STL |
+| [**RedWing Robotics website**](https://github.com/SupreetS2008/Redwing-tech) | Robotics organization website | HTML, CSS |
 
-[RedWing Robotics website project](https://github.com/SupreetS2008/Redwing-tech) · [Earlier community photography website](https://supreets2008.github.io/)
+## Engineering & research experience
+
+**REDstone — Texas A&M University** | Avionics & Fluids · Fall 2026–Present
+- Develop Python graphical interfaces for sensor visualization and rocket engine system monitoring.
+- Build virtual Teensy interfaces to simulate sensor inputs and verify hardware–software communication.
+- Contribute to pressure-transducer integration, instrumentation, and CAD design reviews.
+
+**AgriScout — Precision Agriculture Drone** | Independent project · In development
+- Exploring an autonomous agricultural drone targeting a $750 component budget and a serviceable hybrid airframe.
+- Developing FarmSense AI with Python and OpenCV for crop imagery and NDVI-based vegetation health analysis.
+
+**BEST Robotics — Melissa High School** | Robotics President · 2024–2026
+- Led a 150+ member organization to first place in the robot category and second place overall at the state robotics championship.
+- Designed and fabricated competition robots using Autodesk Inventor and CNC equipment.
+- Authored an award-winning engineering notebook and secured $4,000+ in sponsorships.
 
 ## Hackathon projects
 
@@ -25,24 +42,23 @@ I am a first-year engineering student interested in the intersection of physical
 | [**Frat Flicks**](https://github.com/NikhilMuvva/frat-flick) · TAMU HowdyHack 2026 | Team-built rhythm game controlled by webcam-tracked two-finger gestures, with beatmaps, scoring, and keyboard fallback | Godot 4, Python, MediaPipe, OpenCV |
 | [**SnoozeLose**](https://github.com/Uma210/SnoozeLose) | Team-built iOS alarm app prototype exploring game-based alarm dismissal and an animated penguin companion, Pebble | SwiftUI, Xcode, WebView |
 
-## Additional engineering experience
+**HowdyHack 2026:** Most Addictive and Most Commits awards.
 
-- **REDstone / Texas A&M student rocketry** — student team experience with CAD, avionics, and engineering workflows.
-- **AgriScout** — collaborative precision-agriculture drone design concept focused on affordability and serviceability.
-- **BEST Robotics** — competition robot design, fabrication, and engineering documentation.
-- **ENGR 102 team project** — collaborative Python desktop game; contributed to core logic and project concept.
+## Technical skills
 
-## Tools and technologies
+| Area | Tools |
+| --- | --- |
+| Programming & visualization | Python, Java, JavaScript, HTML/CSS, NumPy, Matplotlib, OpenCV, Git/GitHub |
+| Mechanical design & fabrication | Onshape, Autodesk Inventor, AutoCAD, FreeCAD, CNC, 3D printing, soldering |
+| Embedded & mobile development | Teensy, Raspberry Pi, SwiftUI, Xcode |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![CAD](https://img.shields.io/badge/CAD%20%26%20Prototyping-500000?style=flat-square)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
+## Honors & professional involvement
 
-**Currently exploring:** guidance, navigation and control; embedded systems; flight simulation; CAD and design validation.
+- ASME INSPIRE Charles W.E. Clarke Scholarship (2026)
+- Sigma Gamma Tau Aerospace Mentorship Program — Mentee
+- Blue Ocean Entrepreneurship Competition — Top 100 Finalist (2025)
+- President’s Volunteer Service Award — Bronze (2024)
 
-I am interested in summer 2027 engineering internships, undergraduate research, and collaborative engineering projects.
+**Research interests:** Avionics, autonomous systems, guidance, navigation & control, propulsion, CFD, and instrumentation.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/) · [Earlier community photography website](https://supreets2008.github.io/)
