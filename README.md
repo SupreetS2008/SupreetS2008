@@ -20,6 +20,7 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 | [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Conceptual RC airframe geometry study; not flight validated | CAD, STEP, STL |
 | **ZeroBit GPS** (private development) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
 | [**RedWing Robotics website**](https://github.com/SupreetS2008/Redwing-tech) | Robotics organization website | HTML, CSS |
+| [**SPADE — Texas A&M website**](https://spade-tamu.github.io/) · [Source](https://github.com/spade-tamu/spade-tamu.github.io) | Responsive engineering club site with interactive project models, animated officer cards, and automated deployment | React, TypeScript, Vite, Tailwind CSS, GitHub Actions |
 
 ## Project gallery
 
@@ -50,6 +51,14 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 <br><strong><a href="https://github.com/Uma210/SnoozeLose">SnoozeLose</a></strong>
 <br>Original team app icon and Pebble character art
 <br><sub>SwiftUI alarm app prototype</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+<a href="https://spade-tamu.github.io/"><img src="https://raw.githubusercontent.com/spade-tamu/spade-tamu.github.io/main/public/brand/spade_mark_transparent.png" width="150" alt="SPADE club spade logo"></a>
+<br><strong><a href="https://spade-tamu.github.io/">SPADE — Texas A&amp;M</a></strong>
+<br>Engineering student organization website · Interactive project models &amp; animated officer cards
+<br><sub><a href="https://spade-tamu.github.io/">Live website</a> · <a href="https://github.com/spade-tamu/spade-tamu.github.io">Source code</a></sub>
 </td>
 </tr>
 </table>
