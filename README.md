@@ -4,7 +4,7 @@
 
 [![Launch interactive portfolio](https://img.shields.io/badge/ENTER%20COCKPIT-1677B8?style=for-the-badge)](https://supreets2008.github.io/engineering-portfolio/)
 
-[Projects](#selected-projects) · [Gallery](#project-gallery) · [Experience](#engineering--research-experience) · [Hackathons](#hackathon-projects) · [Skills](#technical-skills)
+[Portfolio projects](https://supreets2008.github.io/engineering-portfolio/#projects) · [Résumé](https://supreets2008.github.io/engineering-portfolio/resume.html) · [Projects](#selected-projects) · [Gallery](#project-gallery) · [Experience](#engineering--research-experience) · [Hackathons](#hackathon-projects) · [Skills](#technical-skills)
 
 </div>
 
@@ -24,9 +24,9 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 
 [![Grand Teton flight environment — enter the interactive engineering portfolio](https://raw.githubusercontent.com/SupreetS2008/engineering-portfolio/main/assets/teton-golden-hour.jpg)](https://supreets2008.github.io/engineering-portfolio/)
 
-Fly through my engineering work in an interactive 3D cockpit. Explore the terrain, control the aircraft, and switch between projects, experience, and contact stations.
+Browse my engineering projects, individual case studies, experience, and résumé, or optionally take the controls in the original interactive 3D cockpit over the Tetons.
 
-[**Enter cockpit**](https://supreets2008.github.io/engineering-portfolio/) · [Portfolio source](https://github.com/SupreetS2008/engineering-portfolio) · [Asset credits](https://github.com/SupreetS2008/engineering-portfolio/blob/main/credits.html)
+[**View portfolio**](https://supreets2008.github.io/engineering-portfolio/) · [**Fly over the Tetons**](https://supreets2008.github.io/engineering-portfolio/fly.html#home) · [Portfolio source](https://github.com/SupreetS2008/engineering-portfolio) · [Asset credits](https://github.com/SupreetS2008/engineering-portfolio/blob/main/credits.html)
 
 <details>
 <summary><b>Flight controls &amp; navigation</b></summary>
@@ -48,7 +48,7 @@ You can also use the on-screen controls, switch camera views, enable sound, paus
 | Project | Engineering focus | Technology |
 | --- | --- | --- |
 | [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Conceptual RC airframe geometry study; not flight validated | CAD, STEP, STL |
-| **ZeroBit GPS** (private development) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
+| [**ZeroBit GPS**](https://supreets2008.github.io/engineering-portfolio/projects/zerobit.html) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
 | [**RedWing Robotics website**](https://github.com/SupreetS2008/Redwing-tech) | Robotics organization website | HTML, CSS |
 | [**SPADE — Texas A&M website**](https://spade-tamu.github.io/) · [Source](https://github.com/spade-tamu/spade-tamu.github.io) | Responsive engineering club site with interactive project models, animated officer cards, and automated deployment | React, TypeScript, Vite, Tailwind CSS, GitHub Actions |
 
@@ -94,16 +94,16 @@ You can also use the on-screen controls, switch camera views, enable sound, paus
 
 ## Engineering & research experience
 
-**REDstone — Texas A&M University** | Avionics & Fluids · Fall 2026–Present
+[**REDstone — Texas A&M University**](https://supreets2008.github.io/engineering-portfolio/projects/redstone.html) | Avionics & Fluids · Fall 2026–Present
 - Develop Python graphical interfaces for sensor visualization and rocket engine system monitoring.
 - Build virtual Teensy interfaces to simulate sensor inputs and verify hardware–software communication.
 - Contribute to pressure-transducer integration, instrumentation, and CAD design reviews.
 
-**AgriScout — Precision Agriculture Drone** | Independent project · In development
+[**AgriScout — Precision Agriculture Drone**](https://supreets2008.github.io/engineering-portfolio/projects/agriscout.html) | Independent project · In development
 - Exploring an autonomous agricultural drone targeting a $750 component budget and a serviceable hybrid airframe.
 - Developing FarmSense AI with Python and OpenCV for crop imagery and NDVI-based vegetation health analysis.
 
-**BEST Robotics — Melissa High School** | Robotics President · 2024–2026
+[**BEST Robotics — Melissa High School**](https://supreets2008.github.io/engineering-portfolio/projects/best.html) | Robotics President · 2024–2026
 - Led a 150+ member organization to first place in the robot category and second place overall at the state robotics championship.
 - Designed and fabricated competition robots using Autodesk Inventor and CNC equipment.
 - Authored an award-winning engineering notebook and secured $4,000+ in sponsorships.

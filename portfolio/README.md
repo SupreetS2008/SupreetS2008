@@ -1,20 +1,7 @@
-# Interactive engineering portfolio
+# Archived terminal-style prototype
 
-A React and Vite portfolio companion to the GitHub profile. The blue FaultyTerminal visualization comes from React Bits (David Haz) and is integrated into the portfolio application with the original shader and CSS. See `public/react-bits-license.txt` for its license.
+The personal engineering portfolio now uses the original aircraft and mountain environment. The canonical live site is [Supreet Sudharshana | Engineering Portfolio](https://supreets2008.github.io/engineering-portfolio/), maintained at [engineering-portfolio](https://github.com/SupreetS2008/engineering-portfolio). The legacy GitHub Pages address redirects to that site.
 
-## Running locally
+This React/Vite terminal prototype is retained for development history. Do not publish its build into /docs; doing so would overwrite the canonical redirect. The FaultyTerminal visualization comes from React Bits (David Haz); original license: public/react-bits-license.txt.
 
-```sh
-npm install
-npm run dev
-```
-
-## Publishing
-
-```sh
-npm run build
-```
-
-The generated `dist` folder is published from the profile repository's `/docs` directory. Copy its built contents into `/docs` (retaining `.nojekyll`) and commit. The app uses relative build paths to support project-level GitHub Pages hosting.
-
-The simulated terminal accepts only its predefined portfolio navigation commands; it never executes shell commands. The animation can be paused and respects reduced-motion preferences. If WebGL2 is unavailable, the CSS terminal backing and portfolio controls remain usable.
+Local preview only: npm install, npm run dev.
