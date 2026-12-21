@@ -1,12 +1,20 @@
-![Kyrie Irving raising his arms in an arena](assets/profile-banner.jpg)
+[![Supreet Sudharshana — blue terminal engineering portfolio. Click to launch the interactive site.](assets/terminal-banner.svg)](https://supreets2008.github.io/SupreetS2008/)
+
+<div align="center">
+
+[![Launch interactive portfolio](https://img.shields.io/badge/LAUNCH%20PORTFOLIO-1677B8?style=for-the-badge&logo=gnubash&logoColor=white)](https://supreets2008.github.io/SupreetS2008/)
+
+[Projects](#selected-projects) · [Gallery](#project-gallery) · [Experience](#engineering--research-experience) · [Hackathons](#hackathon-projects) · [Skills](#technical-skills)
+
+</div>
 
 # Supreet Sudharshana
 
 **Texas A&M Engineering ’30 | Avionics, autonomous systems, CAD & software**
 
-[![Texas A&M](https://img.shields.io/badge/Texas%20A%26M-500000?style=flat-square)](https://www.tamu.edu/)
+[![Texas A&M](https://img.shields.io/badge/Texas%20A%26M-17649C?style=flat-square)](https://www.tamu.edu/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supreet-sudharshana/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SupreetS2008)
+[![GitHub](https://img.shields.io/badge/GitHub-183C63?style=flat-square&logo=github&logoColor=white)](https://github.com/SupreetS2008)
 
 I'm a first-year General Engineering student at Texas A&M University (intended Mechanical Engineering, expected May 2030) with a strong interest in aerospace. I build at the intersection of software, electronics, and mechanical design, from sensor visualization and avionics interfaces to robotics and aircraft CAD.
 
@@ -23,6 +31,9 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 | [**SPADE — Texas A&M website**](https://spade-tamu.github.io/) · [Source](https://github.com/spade-tamu/spade-tamu.github.io) | Responsive engineering club site with interactive project models, animated officer cards, and automated deployment | React, TypeScript, Vite, Tailwind CSS, GitHub Actions |
 
 ## Project gallery
+
+<details open>
+<summary><b>Explore the visual project gallery</b></summary>
 
 <table>
 <tr>
@@ -63,6 +74,17 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 </tr>
 </table>
 
+</details>
+
+<details>
+<summary><b>Terminal mode — try it yourself</b></summary>
+
+The interactive portfolio runs a blue FaultyTerminal visualization from React Bits. Change the glyph modes, pause the animation, move your cursor over the display, or use simulated commands such as `help`, `projects`, `skills`, and `experience` to explore the projects.
+
+[Open the live terminal →](https://supreets2008.github.io/SupreetS2008/)
+
+</details>
+
 ## Engineering & research experience
 
 **REDstone — Texas A&M University** | Avionics & Fluids · Fall 2026–Present
@@ -98,11 +120,19 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 
 ## Honors & professional involvement
 
+<details>
+<summary><b>Expand honors and professional involvement</b></summary>
+
 - ASME INSPIRE Charles W.E. Clarke Scholarship (2026)
 - Sigma Gamma Tau Aerospace Mentorship Program — Mentee
 - Blue Ocean Entrepreneurship Competition — Top 100 Finalist (2025)
 - President’s Volunteer Service Award — Bronze (2024)
 
+</details>
+
 **Research interests:** Avionics, autonomous systems, guidance, navigation & control, propulsion, CFD, and instrumentation.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/) · [Earlier community photography website](https://supreets2008.github.io/)
+[Explore the interactive portfolio](https://supreets2008.github.io/SupreetS2008/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/) · [Earlier community photography website](https://supreets2008.github.io/)
+
+
+<sub>Terminal visualization built with the FaultyTerminal component from [React Bits](https://reactbits.dev/) by David Haz; view the [license](portfolio/public/react-bits-license.txt).</sub>
