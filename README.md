@@ -1,8 +1,8 @@
-[![Supreet Sudharshana — blue terminal engineering portfolio. Click to launch the interactive site.](assets/terminal-banner.svg)](https://supreets2008.github.io/SupreetS2008/)
+[![Supreet Sudharshana — engineering portfolio cockpit. Click to enter.](assets/cockpit-banner.svg)](https://supreets2008.github.io/engineering-portfolio/)
 
 <div align="center">
 
-[![Launch interactive portfolio](https://img.shields.io/badge/LAUNCH%20PORTFOLIO-1677B8?style=for-the-badge&logo=gnubash&logoColor=white)](https://supreets2008.github.io/SupreetS2008/)
+[![Launch interactive portfolio](https://img.shields.io/badge/ENTER%20COCKPIT-1677B8?style=for-the-badge)](https://supreets2008.github.io/engineering-portfolio/)
 
 [Projects](#selected-projects) · [Gallery](#project-gallery) · [Experience](#engineering--research-experience) · [Hackathons](#hackathon-projects) · [Skills](#technical-skills)
 
@@ -20,11 +20,33 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 
 **Seeking:** Summer 2027 engineering internships and undergraduate research in avionics, autonomous systems, GNC, and mechanical design.
 
+## Interactive engineering portfolio
+
+[![Grand Teton flight environment — enter the interactive engineering portfolio](https://raw.githubusercontent.com/SupreetS2008/engineering-portfolio/main/assets/teton-golden-hour.jpg)](https://supreets2008.github.io/engineering-portfolio/)
+
+Fly through my engineering work in an interactive 3D cockpit. Explore the terrain, control the aircraft, and switch between projects, experience, and contact stations.
+
+[**Enter cockpit**](https://supreets2008.github.io/engineering-portfolio/) · [Portfolio source](https://github.com/SupreetS2008/engineering-portfolio) · [Asset credits](https://github.com/SupreetS2008/engineering-portfolio/blob/main/credits.html)
+
+<details>
+<summary><b>Flight controls &amp; navigation</b></summary>
+
+| Control | Action |
+| --- | --- |
+| Cursor / WASD / arrow keys | Steer aircraft |
+| Q / E | Yaw |
+| Shift / Space | Boost / airbrake |
+| C / R | Camera view / reset |
+| 1–4 | Navigate portfolio sections |
+
+You can also use the on-screen controls, switch camera views, enable sound, pause motion, and skip the animated intro. The flight environment is a visualization, not a validated simulator.
+
+</details>
+
 ## Selected projects
 
 | Project | Engineering focus | Technology |
 | --- | --- | --- |
-| [**Flightline**](https://github.com/SupreetS2008/flightline-portfolio) | Interactive flight-themed engineering portfolio with 3D terrain and flight controls | JavaScript, Three.js, WebGL |
 | [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Conceptual RC airframe geometry study; not flight validated | CAD, STEP, STL |
 | **ZeroBit GPS** (private development) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
 | [**RedWing Robotics website**](https://github.com/SupreetS2008/Redwing-tech) | Robotics organization website | HTML, CSS |
@@ -37,13 +59,7 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/SupreetS2008/flightline-portfolio"><img src="https://raw.githubusercontent.com/SupreetS2008/flightline-portfolio/main/assets/teton-golden-hour.jpg" width="380" alt="Grand Teton environment artwork used by Flightline"></a>
-<br><strong><a href="https://github.com/SupreetS2008/flightline-portfolio">Flightline</a></strong>
-<br>Flight environment artwork · WebGL &amp; Three.js
-<br><sub><a href="https://github.com/SupreetS2008/flightline-portfolio/blob/main/credits.html">Asset credits</a></sub>
-</td>
-<td width="50%" valign="top" align="center">
+<td colspan="2" valign="top" align="center">
 <a href="https://github.com/SupreetS2008/tiltwing-cad-study"><img src="https://raw.githubusercontent.com/SupreetS2008/tiltwing-cad-study/main/assets/tiltwing-isometric.png" width="380" alt="Isometric CAD render of the tilt-wing airframe"></a>
 <br><strong><a href="https://github.com/SupreetS2008/tiltwing-cad-study">Tilt-wing CAD study</a></strong>
 <br>Isometric render of the conceptual STL mesh
@@ -73,15 +89,6 @@ I'm a first-year General Engineering student at Texas A&M University (intended M
 </td>
 </tr>
 </table>
-
-</details>
-
-<details>
-<summary><b>Terminal mode — try it yourself</b></summary>
-
-The interactive portfolio runs a blue FaultyTerminal visualization from React Bits. Change the glyph modes, pause the animation, move your cursor over the display, or use simulated commands such as `help`, `projects`, `skills`, and `experience` to explore the projects.
-
-[Open the live terminal →](https://supreets2008.github.io/SupreetS2008/)
 
 </details>
 
@@ -132,7 +139,7 @@ The interactive portfolio runs a blue FaultyTerminal visualization from React Bi
 
 **Research interests:** Avionics, autonomous systems, guidance, navigation & control, propulsion, CFD, and instrumentation.
 
-[Explore the interactive portfolio](https://supreets2008.github.io/SupreetS2008/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/) · [Earlier community photography website](https://supreets2008.github.io/)
+[Enter the interactive cockpit](https://supreets2008.github.io/engineering-portfolio/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/) · [Earlier community photography website](https://supreets2008.github.io/)
 
 
-<sub>Terminal visualization built with the FaultyTerminal component from [React Bits](https://reactbits.dev/) by David Haz; view the [license](portfolio/public/react-bits-license.txt).</sub>
+
