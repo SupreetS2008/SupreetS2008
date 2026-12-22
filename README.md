@@ -7,6 +7,12 @@
   <a href="https://github.com/SupreetS2008/engineering-portfolio"><img src="https://img.shields.io/badge/SITE%20SOURCE-050505?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source"></a>
 </p>
 
+**Texas A&M engineering student seeking Summer 2027 aerospace, mechanical, avionics and GNC internships and undergraduate research.**
+
+[View my portfolio](https://supreets2008.github.io/engineering-portfolio/) · [Résumé](https://supreets2008.github.io/engineering-portfolio/resume.html) · [CAD study](https://github.com/SupreetS2008/tiltwing-cad-study) · [SPADE website](https://github.com/SupreetS2008/spade-website)
+
+**Core technical work:** Onshape CAD and 3D printing · Python instrumentation and testing · React/JavaScript · SwiftUI · systems documentation.
+
 <br>
 
 <img src="assets/brand/section-01.svg" width="100%" alt="01 — Who I am">
@@ -55,7 +61,7 @@ I'm a first-year engineering student at **Texas A&M** chasing the parts of aeros
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-tiltwing"><img src="assets/projects/mach.jpg" width="100%" alt="Mach tilt-wing RC airframe, 3D render"></a>
 <sub><code>TW-03</code> · AEROSPACE · 2026</sub><br>
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-tiltwing"><b>Mach</b></a> · <a href="https://github.com/SupreetS2008/tiltwing-cad-study"><sub>CAD repo</sub></a><br>
-<sub>Conceptual RC aircraft with a tilting wing architecture and open-source flight control planning.</sub>
+<sub>Completed concept CAD study of a tilting-wing RC airframe; flight validation is future work.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-best"><img src="assets/projects/best.jpg" width="100%" alt="BEST robot assembly drawing"></a>
@@ -69,7 +75,7 @@ I'm a first-year engineering student at **Texas A&M** chasing the parts of aeros
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-zerobit"><img src="assets/projects/zerobit.jpg" width="100%" alt="ZeroBit GPS app screens"></a>
 <sub><code>ZB-05</code> · SOFTWARE · iOS · 2026</sub><br>
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-zerobit"><b>ZeroBit GPS</b></a><br>
-<sub>A native iPhone location-testing tool for developer devices, with a monochrome dithered map and a morphing dock.</sub>
+<sub>An experimental native iPhone location-testing prototype for developer-owned devices; source remains private.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-spade"><img src="assets/projects/spade.jpg" width="100%" alt="SPADE website hero"></a>
