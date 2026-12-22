@@ -1,145 +1,158 @@
-[![Supreet Sudharshana — engineering portfolio cockpit. Click to enter.](assets/cockpit-banner.svg)](https://supreets2008.github.io/engineering-portfolio/)
+<a href="https://supreets2008.github.io/engineering-portfolio/"><img src="assets/brand/header.svg" width="100%" alt="Supreet Sudharshana — engineering portfolio. Seeking Summer 2027 internships. Texas A&M, class of 2030."></a>
 
-<div align="center">
+<p align="center">
+  <a href="https://supreets2008.github.io/engineering-portfolio/"><img src="https://img.shields.io/badge/VIEW%20THE%20WORK%20%E2%86%92-ffffff?style=for-the-badge&labelColor=ffffff" alt="View the work"></a>
+  <a href="https://www.linkedin.com/in/supreet-sudharshana/"><img src="https://img.shields.io/badge/LINKEDIN-050505?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:supreet20@tamu.edu"><img src="https://img.shields.io/badge/EMAIL-050505?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/SupreetS2008/engineering-portfolio"><img src="https://img.shields.io/badge/SITE%20SOURCE-050505?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source"></a>
+</p>
 
-[![Launch interactive portfolio](https://img.shields.io/badge/ENTER%20COCKPIT-1677B8?style=for-the-badge)](https://supreets2008.github.io/engineering-portfolio/)
+<br>
 
-[Portfolio projects](https://supreets2008.github.io/engineering-portfolio/#projects) · [Résumé](https://supreets2008.github.io/engineering-portfolio/resume.html) · [Projects](#selected-projects) · [Gallery](#project-gallery) · [Experience](#engineering--research-experience) · [Hackathons](#hackathon-projects) · [Skills](#technical-skills)
+<img src="assets/brand/section-01.svg" width="100%" alt="01 — Who I am">
 
-</div>
+I'm a first-year engineering student at **Texas A&M** chasing the parts of aerospace **where hardware meets code**: guidance, navigation and control, propulsion, CFD and instrumentation. I like **owning a problem end to end**: sketch it, model it, wire it, break it, fix it, then write down why.
 
-# Supreet Sudharshana
+`AVIONICS` `AUTONOMOUS SYSTEMS` `GNC` `PROPULSION` `CFD` `INSTRUMENTATION`
 
-**Texas A&M Engineering ’30 | Avionics, autonomous systems, CAD & software**
+**Seeking →** Summer 2027 engineering internships & undergraduate research.
 
-[![Texas A&M](https://img.shields.io/badge/Texas%20A%26M-17649C?style=flat-square)](https://www.tamu.edu/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/supreet-sudharshana/)
-[![GitHub](https://img.shields.io/badge/GitHub-183C63?style=flat-square&logo=github&logoColor=white)](https://github.com/SupreetS2008)
+<img src="assets/personal/field-notes.jpg" width="100%" alt="Three photos: holding the UIL State robotics trophies in 2025, standing on the sideline at Kyle Field, and a mirror selfie in a Texas A&M shirt">
 
-I'm a first-year General Engineering student at Texas A&M University (intended Mechanical Engineering, expected May 2030) with a strong interest in aerospace. I build at the intersection of software, electronics, and mechanical design, from sensor visualization and avionics interfaces to robotics and aircraft CAD.
+**Off the clock**
 
-**Seeking:** Summer 2027 engineering internships and undergraduate research in avionics, autonomous systems, GNC, and mechanical design.
+| | |
+| :-- | :-- |
+| `JETS` | Fighter jets are what pulled me toward aerospace. The F-22 on my site is there for a reason, and a flight game is on my build list. |
+| `CAMERA` | I run **Flicks Focused**: shooting events, then editing and color-grading the photos and film. |
+| `GAME DAY` | Aggie football at Kyle Field. Gig 'em. |
+| `SIDE BUILDS` | Hackathon games, an alarm app you have to beat to turn off, and whatever idea won't leave me alone. If it sticks, I prototype it. |
+| `ROBOTICS` | BEST Robotics took my team to UIL State in 2025: 1st Place Top Robot and State 1st Runner-Up. |
 
-## Interactive engineering portfolio
+<img src="assets/brand/stats.svg" width="100%" alt="150+ robotics members led · 111-page engineering notebook · 7 pressure transducers instrumented · 3.92 dual-credit GPA">
 
-[![Grand Teton flight environment — enter the interactive engineering portfolio](https://raw.githubusercontent.com/SupreetS2008/engineering-portfolio/main/assets/teton-golden-hour.jpg)](https://supreets2008.github.io/engineering-portfolio/)
+<br>
 
-Browse my engineering projects, individual case studies, experience, and résumé, or optionally take the controls in the original interactive 3D cockpit over the Tetons.
-
-[**View portfolio**](https://supreets2008.github.io/engineering-portfolio/) · [**Fly over the Tetons**](https://supreets2008.github.io/engineering-portfolio/fly.html#home) · [Portfolio source](https://github.com/SupreetS2008/engineering-portfolio) · [Asset credits](https://github.com/SupreetS2008/engineering-portfolio/blob/main/credits.html)
-
-<details>
-<summary><b>Flight controls &amp; navigation</b></summary>
-
-| Control | Action |
-| --- | --- |
-| Cursor / WASD / arrow keys | Steer aircraft |
-| Q / E | Yaw |
-| Shift / Space | Boost / airbrake |
-| C / R | Camera view / reset |
-| 1–4 | Navigate portfolio sections |
-
-You can also use the on-screen controls, switch camera views, enable sound, pause motion, and skip the animated intro. The flight environment is a visualization, not a validated simulator.
-
-</details>
-
-## Selected projects
-
-| Project | Engineering focus | Technology |
-| --- | --- | --- |
-| [**Tilt-wing CAD study**](https://github.com/SupreetS2008/tiltwing-cad-study) | Conceptual RC airframe geometry study; not flight validated | CAD, STEP, STL |
-| [**ZeroBit GPS**](https://supreets2008.github.io/engineering-portfolio/projects/zerobit.html) | Experimental location-testing application for developer-owned iOS devices; native UI and local development bridge | SwiftUI, MapKit, Metal, Python |
-| [**RedWing Robotics website**](https://github.com/SupreetS2008/Redwing-tech) | Robotics organization website | HTML, CSS |
-| [**SPADE — Texas A&M website**](https://spade-tamu.github.io/) · [Source](https://github.com/spade-tamu/spade-tamu.github.io) | Responsive engineering club site with interactive project models, animated officer cards, and automated deployment | React, TypeScript, Vite, Tailwind CSS, GitHub Actions |
-
-## Project gallery
-
-<details open>
-<summary><b>Explore the visual project gallery</b></summary>
+<img src="assets/brand/section-02.svg" width="100%" alt="02 — Selected work">
 
 <table>
 <tr>
-<td colspan="2" valign="top" align="center">
-<a href="https://github.com/SupreetS2008/tiltwing-cad-study"><img src="https://raw.githubusercontent.com/SupreetS2008/tiltwing-cad-study/main/assets/tiltwing-isometric.png" width="380" alt="Isometric CAD render of the tilt-wing airframe"></a>
-<br><strong><a href="https://github.com/SupreetS2008/tiltwing-cad-study">Tilt-wing CAD study</a></strong>
-<br>Isometric render of the conceptual STL mesh
-<br><sub><a href="https://github.com/SupreetS2008/tiltwing-cad-study/blob/main/assets/tiltwing-top.png">Top-down render</a></sub>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-redstone"><img src="assets/projects/redstone.jpg" width="100%" alt="REDstone Elysium engraved part, 3D wireframe render"></a>
+<sub><code>RS-01</code> · ROCKETRY · FALL 2026 – PRESENT</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-redstone"><b>REDstone</b></a><br>
+<sub>Main structures member for a student rocket propulsion team: CAD and 3D-printed parts, plus the control GUI and sensor instrumentation.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-agriscout"><img src="assets/projects/agriscout.jpg" width="100%" alt="AgriScout drone engineering drawing"></a>
+<sub><code>AG-02</code> · UAV · JAN 2025 – PRESENT</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-agriscout"><b>AgriScout</b></a><br>
+<sub>An affordable crop-health drone combining an engineered airframe, flight control and NDVI imagery.</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/NikhilMuvva/frat-flick"><img src="https://raw.githubusercontent.com/NikhilMuvva/frat-flick/main/docs/screenshots/05_gameplay.png" width="380" alt="Frat Flicks gameplay screenshot showing rhythm targets and score"></a>
-<br><strong><a href="https://github.com/NikhilMuvva/frat-flick">Frat Flicks</a></strong>
-<br>Original team gameplay screenshot · HowdyHack 2026
-<br><sub><a href="https://github.com/NikhilMuvva/frat-flick/blob/main/docs/screenshots/01_title.png">Title screen</a></sub>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-tiltwing"><img src="assets/projects/mach.jpg" width="100%" alt="Mach tilt-wing RC airframe, 3D render"></a>
+<sub><code>TW-03</code> · AEROSPACE · 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-tiltwing"><b>Mach</b></a> · <a href="https://github.com/SupreetS2008/tiltwing-cad-study"><sub>CAD repo</sub></a><br>
+<sub>Conceptual RC aircraft with a tilting wing architecture and open-source flight control planning.</sub>
 </td>
-<td width="50%" valign="top" align="center">
-<a href="https://github.com/Uma210/SnoozeLose"><img src="https://raw.githubusercontent.com/Uma210/SnoozeLose/main/final-product/app/SnoozeLose/Assets.xcassets/AppIcon.appiconset/SnoozeLoseIcon.png" width="155" alt="SnoozeLose penguin alarm app icon"> <img src="https://raw.githubusercontent.com/Uma210/SnoozeLose/main/final-product/app/SnoozeLose/Assets.xcassets/PebbleLoading.imageset/PebbleLoading.png" width="146" alt="Pebble penguin character artwork"></a>
-<br><strong><a href="https://github.com/Uma210/SnoozeLose">SnoozeLose</a></strong>
-<br>Original team app icon and Pebble character art
-<br><sub>SwiftUI alarm app prototype</sub>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-best"><img src="assets/projects/best.jpg" width="100%" alt="BEST robot assembly drawing"></a>
+<sub><code>BR-04</code> · ROBOTICS · AUG 2024 – MAY 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-best"><b>BEST Robotics</b></a><br>
+<sub>Led a 150+ member robotics organization while designing and fabricating competition robots.</sub>
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center">
-<a href="https://spade-tamu.github.io/"><img src="https://raw.githubusercontent.com/spade-tamu/spade-tamu.github.io/main/public/brand/spade_mark_transparent.png" width="150" alt="SPADE club spade logo"></a>
-<br><strong><a href="https://spade-tamu.github.io/">SPADE — Texas A&amp;M</a></strong>
-<br>Engineering student organization website · Interactive project models &amp; animated officer cards
-<br><sub><a href="https://spade-tamu.github.io/">Live website</a> · <a href="https://github.com/spade-tamu/spade-tamu.github.io">Source code</a></sub>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-zerobit"><img src="assets/projects/zerobit.jpg" width="100%" alt="ZeroBit GPS app screens"></a>
+<sub><code>ZB-05</code> · SOFTWARE · iOS · 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-zerobit"><b>ZeroBit GPS</b></a><br>
+<sub>A native iPhone location-testing tool for developer devices, with a monochrome dithered map and a morphing dock.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-spade"><img src="assets/projects/spade.jpg" width="100%" alt="SPADE website hero"></a>
+<sub><code>SP-06</code> · SOFTWARE · 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-spade"><b>SPADE</b></a> · <a href="https://spade-tamu.github.io/"><sub>live site</sub></a><br>
+<sub>Responsive engineering club website with interactive project models and animated officer cards.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-frat-flicks"><img src="assets/projects/frat-flicks.jpg" width="100%" alt="Frat Flicks gameplay"></a>
+<sub><code>FF-07</code> · HACKATHON · HOWDYHACK 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-frat-flicks"><b>Frat Flicks</b></a><br>
+<sub>Four-person team rhythm game driven by webcam gesture tracking and Godot. Most Addictive &amp; Most Commits awards.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-snoozelose"><img src="assets/projects/snoozelose.jpg" width="100%" alt="SnoozeLose app screens"></a>
+<sub><code>SL-08</code> · iOS · 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-snoozelose"><b>SnoozeLose</b></a><br>
+<sub>An alarm you can only turn off by winning a wake-up game, with Pebble the penguin as your companion.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-flicks-focused"><img src="assets/projects/flicks-focused.jpg" width="100%" alt="Flicks Focused night shoot"></a>
+<sub><code>FX-09</code> · BUSINESS · 2026</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-flicks-focused"><b>Flicks Focused</b></a><br>
+<sub>An event photography and videography company built around story-driven, client-first coverage.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://supreets2008.github.io/engineering-portfolio/#projects"><img src="assets/projects/all.jpg" width="100%" alt="View the full log of case studies"></a>
+<sub><code>INDEX</code> · 09 CASE STUDIES</sub><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#projects"><b>Open the portfolio →</b></a><br>
+<sub>3D models you can rotate, interface galleries, photos and full write-ups.</sub>
 </td>
 </tr>
 </table>
 
-</details>
+<br>
 
-## Engineering & research experience
+<img src="assets/brand/section-03.svg" width="100%" alt="03 — Experience">
 
-[**REDstone — Texas A&M University**](https://supreets2008.github.io/engineering-portfolio/projects/redstone.html) | Avionics & Fluids · Fall 2026–Present
-- Develop Python graphical interfaces for sensor visualization and rocket engine system monitoring.
-- Build virtual Teensy interfaces to simulate sensor inputs and verify hardware–software communication.
-- Contribute to pressure-transducer integration, instrumentation, and CAD design reviews.
+| T+ | Mission | Log |
+| :-- | :-- | :-- |
+| `00`<br><sub>FALL 2026 – PRESENT</sub> | **Structures lead · Avionics & Fluids**<br><sub>REDSTONE · TEXAS A&M</sub> | Main structures member: I design most of my parts in Onshape and 3D print them, and I want to keep growing in CAD. Also work on the Python control GUI, 7 pressure transducers, virtual Teensy testing and 2 P&IDs. |
+| `01`<br><sub>AUG 2024 – MAY 2026</sub> | **Robotics President**<br><sub>BEST ROBOTICS · MELISSA HIGH SCHOOL</sub> | Led 150+ members; 1st Place Robot and 2nd Overall at state. Mentored students and secured $4,000+ in sponsorships. |
+| `02`<br><sub>MAY – AUG 2026</sub> | **Pro Customer Service Specialist**<br><sub>THE HOME DEPOT</sub> | Prepared 120+ material packages and quotes and supported commercial orders for 80+ contractors. |
+| `03`<br><sub>AUG 2025 – MAY 2026</sub> | **IT Practicum Student**<br><sub>MELISSA ISD · TECHNOLOGY</sub> | Restored 130+ Chromebooks, tracked inventory and supported district testing technology. |
+| `04`<br><sub>JULY – AUG 2025</sub> | **CTE Intern**<br><sub>MELISSA ISD · OPERATIONS</sub> | Helped install 50+ rooftop HVAC units; completed OSHA 10-hour training and supported maintenance. |
 
-[**AgriScout — Precision Agriculture Drone**](https://supreets2008.github.io/engineering-portfolio/projects/agriscout.html) | Independent project · In development
-- Exploring an autonomous agricultural drone targeting a $750 component budget and a serviceable hybrid airframe.
-- Developing FarmSense AI with Python and OpenCV for crop imagery and NDVI-based vegetation health analysis.
+<sub>**EDUCATION** · Texas A&M University, General Engineering (intended B.S. Mechanical Engineering), expected May 2030 · Collin College, dual credit, 3.92 GPA, 2× President's List · Melissa High School</sub>
 
-[**BEST Robotics — Melissa High School**](https://supreets2008.github.io/engineering-portfolio/projects/best.html) | Robotics President · 2024–2026
-- Led a 150+ member organization to first place in the robot category and second place overall at the state robotics championship.
-- Designed and fabricated competition robots using Autodesk Inventor and CNC equipment.
-- Authored an award-winning engineering notebook and secured $4,000+ in sponsorships.
+<br>
 
-## Hackathon projects
+<img src="assets/brand/section-04.svg" width="100%" alt="04 — Skills and tools">
 
-| Project | Engineering focus | Technology |
-| --- | --- | --- |
-| [**Frat Flicks**](https://github.com/NikhilMuvva/frat-flick) · TAMU HowdyHack 2026 | Team-built rhythm game controlled by webcam-tracked two-finger gestures, with beatmaps, scoring, and keyboard fallback | Godot 4, Python, MediaPipe, OpenCV |
-| [**SnoozeLose**](https://github.com/Uma210/SnoozeLose) | Team-built iOS alarm app prototype exploring game-based alarm dismissal and an animated penguin companion, Pebble | SwiftUI, Xcode, WebView |
+<sub><b>PROGRAMMING</b></sub><br>
+<img src="https://img.shields.io/badge/Python-050505?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-050505?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/JavaScript-050505?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Swift-050505?style=flat-square&logo=swift&logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/HTML%2FCSS-050505?style=flat-square&logo=html5&logoColor=white" alt="HTML/CSS"> <img src="https://img.shields.io/badge/NumPy-050505?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-050505?style=flat-square" alt="Matplotlib"> <img src="https://img.shields.io/badge/OpenCV-050505?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/MediaPipe-050505?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe"> <img src="https://img.shields.io/badge/Godot-050505?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"> <img src="https://img.shields.io/badge/Git-050505?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Excel-050505?style=flat-square" alt="Excel">
 
-**HowdyHack 2026:** Most Addictive and Most Commits awards.
+<sub><b>DESIGN & HARDWARE</b></sub><br>
+<img src="https://img.shields.io/badge/Onshape-050505?style=flat-square&logo=onshape&logoColor=white" alt="Onshape"> <img src="https://img.shields.io/badge/Inventor-050505?style=flat-square&logo=autodesk&logoColor=white" alt="Autodesk Inventor"> <img src="https://img.shields.io/badge/AutoCAD-050505?style=flat-square&logo=autocad&logoColor=white" alt="AutoCAD"> <img src="https://img.shields.io/badge/FreeCAD-050505?style=flat-square&logo=freecad&logoColor=white" alt="FreeCAD"> <img src="https://img.shields.io/badge/Teensy-050505?style=flat-square" alt="Teensy"> <img src="https://img.shields.io/badge/Raspberry%20Pi-050505?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"> <img src="https://img.shields.io/badge/Pixhawk-050505?style=flat-square" alt="Pixhawk"> <img src="https://img.shields.io/badge/CNC-050505?style=flat-square" alt="CNC"> <img src="https://img.shields.io/badge/3D%20printing-050505?style=flat-square&logo=prusa3d&logoColor=white" alt="3D printing"> <img src="https://img.shields.io/badge/Soldering-050505?style=flat-square" alt="Soldering">
 
-## Technical skills
-
-| Area | Tools |
-| --- | --- |
-| Programming & visualization | Python, Java, JavaScript, HTML/CSS, NumPy, Matplotlib, OpenCV, Git/GitHub |
-| Mechanical design & fabrication | Onshape, Autodesk Inventor, AutoCAD, FreeCAD, CNC, 3D printing, soldering |
-| Embedded & mobile development | Teensy, Raspberry Pi, SwiftUI, Xcode |
-
-## Honors & professional involvement
+<sub><b>CERTIFICATIONS</b> · OSHA 10-Hour · CAD (Robotics) · First Aid/CPR/AED · Microsoft Word Associate · Adobe Certified Professional (Premiere Pro)</sub>
 
 <details>
-<summary><b>Expand honors and professional involvement</b></summary>
+<summary><sub><b>HONORS & INVOLVEMENT</b></sub></summary>
+<br>
 
 - ASME INSPIRE Charles W.E. Clarke Scholarship (2026)
-- Sigma Gamma Tau Aerospace Mentorship Program — Mentee
-- Blue Ocean Entrepreneurship Competition — Top 100 Finalist (2025)
-- President’s Volunteer Service Award — Bronze (2024)
+- Sigma Gamma Tau Aerospace Mentorship Program, mentee
+- Blue Ocean Entrepreneurship Competition, Top 100 Finalist (2025)
+- President's Volunteer Service Award, Bronze (2024)
 
 </details>
 
-**Research interests:** Avionics, autonomous systems, guidance, navigation & control, propulsion, CFD, and instrumentation.
+<br>
 
-[Enter the interactive cockpit](https://supreets2008.github.io/engineering-portfolio/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/supreet-sudharshana/) · [Earlier community photography website](https://supreets2008.github.io/)
+<img src="assets/brand/section-05.svg" width="100%" alt="05 — Get in touch">
 
+Open to **Summer 2027 internships** and **undergraduate research** in avionics, autonomous systems, GNC and mechanical design.
 
+<a href="https://supreets2008.github.io/engineering-portfolio/"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/supreet-sudharshana/"><b>LinkedIn</b></a> · <a href="mailto:supreet20@tamu.edu"><b>supreet20@tamu.edu</b></a> · <sub>College Station, TX</sub>
 
+<br>
+
+<a href="https://supreets2008.github.io/engineering-portfolio/"><img src="assets/brand/footer.svg" width="100%" alt="Build it. Test it. Write down why."></a>
