@@ -11,6 +11,8 @@
 
 [View my portfolio](https://supreets2008.github.io/engineering-portfolio/) · [Résumé](https://supreets2008.github.io/engineering-portfolio/resume.html) · [CAD study](https://github.com/SupreetS2008/tiltwing-cad-study) · [SPADE website](https://github.com/SupreetS2008/spade-website)
 
+**Engineering verification:** [Aircraft mesh audit (10,258 STL triangles)](https://github.com/SupreetS2008/tiltwing-cad-study#reproducible-mesh-audit) · [Flight-model tests](https://github.com/SupreetS2008/engineering-portfolio/actions/workflows/ci.yml) · [SPADE website checks](https://github.com/SupreetS2008/spade-website/actions/workflows/ci.yml)
+
 **Core technical work:** Onshape CAD and 3D printing · Python instrumentation and testing · React/JavaScript · SwiftUI · systems documentation.
 
 <br>
