@@ -96,7 +96,7 @@ I'm a first-year engineering student at **Texas A&M** chasing the parts of aeros
 <td width="50%" valign="top">
 <a href="https://supreets2008.github.io/engineering-portfolio/#project-flicks-focused"><img src="assets/projects/flicks-focused.jpg" width="100%" alt="Flicks Focused night shoot"></a>
 <sub><code>FX-09</code> · BUSINESS · 2026</sub><br>
-<a href="https://supreets2008.github.io/engineering-portfolio/#project-flicks-focused"><b>Flicks Focused</b></a><br>
+<a href="https://supreets2008.github.io/engineering-portfolio/#project-flicks-focused"><b>Flicks Focused</b></a> · <a href="https://flicks-focused.github.io/"><sub>live site</sub></a><br>
 <sub>An event photography and videography company built around story-driven, client-first coverage.</sub>
 </td>
 <td width="50%" valign="top">
